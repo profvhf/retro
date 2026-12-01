@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Nabla&display=swap');
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: radial-gradient(circle at top, #162447 0%, #0a1128 100%);
+  color: #f8f9fa;
+  min-height: 100vh;
+  margin: 0;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-family: 'Nabla', system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: 'EDPT' 130, 'EHLT' 16;
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  text-align: center;
+  margin: 0 0 32px;
+  filter: drop-shadow(0 6px 0 #040714);
+}
+
+#catalogo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  flex: 1 1 360px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: #131f3a;
+  border: 2px solid #ffb703;
+  border-radius: 8px;
+  padding: 16px;
+  text-decoration: none;
+  box-shadow: 6px 6px 0px #040714;
+  transition: transform 0.15s ease, box-shadow 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.card:hover {
+  transform: translate(-3px, -3px);
+  border-color: #ffd166;
+  box-shadow: 9px 9px 0px #fb8500;
+}
+
+.card img {
+  width: 190px;
+  height: 115px;
+  object-fit: cover;
+  background: #0a1128;
+  border: 2px solid #040714;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.titulo {
+  display: block;
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 2px 2px 0px #040714;
+  margin-bottom: 10px;
+}
+
+.card:hover .titulo {
+  color: #ffd166;
+}
+
+.subtitulo {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: bold;
+  color: #0a1128;
+  background: #ffb703;
+  padding: 4px 10px;
+  border-radius: 4px;
+  box-shadow: 2px 2px 0px #040714;
+}
+
+/* Tela do Emulador */
+.barra {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 900px;
+  margin: 0 auto 16px;
+}
+
+.barra button {
+  background: #ffb703;
+  color: #0a1128;
+  border: 2px solid #040714;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 4px 4px 0px #040714;
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.1s ease;
+}
+
+.barra button:hover {
+  background: #ffd166;
+  transform: translate(-2px, -2px);
+}
+
+.barra h2 {
+  font-family: 'Nabla', system-ui;
+  font-weight: 400;
+  font-variation-settings: 'EDPT' 100, 'EHLT' 12;
+  font-size: 28px;
+  margin: 0;
+  filter: drop-shadow(0 4px 0 #040714);
+}
+
+#game {
+  width: 100%;
+  max-width: 900px;
+  height: 75vh;
+  margin: 0 auto;
+  background: #000;
+  border: 3px solid #ffb703;
+  border-radius: 8px;
+  box-shadow: 8px 8px 0px #040714;
+}
