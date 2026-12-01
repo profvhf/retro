@@ -14,6 +14,12 @@ body {
   box-sizing: border-box;
 }
 
+#lista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
 h1 {
   font-family: 'Nabla', system-ui;
   font-optical-sizing: auto;
@@ -134,4 +140,14 @@ h1 {
   border: 3px solid #ffb703;
   border-radius: 8px;
   box-shadow: 8px 8px 0px #040714;
+}
+
+.voltar {
+  display: block;
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 2px 2px 0px #040714;
+  margin-bottom: 10px;
+  text-decoration: none;
 }

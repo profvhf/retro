@@ -1,1 +1,1 @@
-const ROMS = ['Sonic The Hedgehog.md'];
+const ROMS = ['Sonic The Hedgehog.md', 'Sonic The Hedgehog 2.md','Sonic The Hedgehog 3 & Knucles.md', 'Super Mario World.sfc', 'Super Mario Kart.sfc', 'The Legend of Zelda - A Link to the Past.sfc', 'Super Mario Bros.nes', 'Rock N Roll Racing.sfc'];
